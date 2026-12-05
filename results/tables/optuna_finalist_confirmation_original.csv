@@ -1,0 +1,3 @@
+original_trial,chosen_threshold,chosen_min_lesion_ml,mean_val_patient_lesion_f1,mean_selection_score,mean_val_patient_full_dice,mean_val_patient_fp_count,seed1_f1,seed2_f1,seed1_dice,seed2_dice,seed1_best_epoch,seed2_best_epoch
+10,0.25,0.02,0.469551282051282,0.5315521378723107,0.6200085582102866,3.0,0.575,0.3641025641025641,0.6273447254410425,0.6126723909795307,190,190
+5,0.4,0.02,0.2875,0.3130268628602964,0.2552686286029643,50.75,0.575,0.0,0.5105372572059286,0.0,190,10
