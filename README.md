@@ -18,6 +18,7 @@ This semester project investigates whether a paired-input 3D neural network can 
 | 6 | [v003 decoder](code/06_decoder_v003/) | Multiscale dilated decoder and controlled validation comparison |
 | 7 | [v003b combined model](code/07_combined_v003b/) | Executed 70% sampling + dilated decoder |
 | 8 | [Visualization](code/08_visualization/) | Export MRI comparison slices |
+| 9 | [Detailed Model Comparison Workbook](results/tables/MS_Three_Model_Comparison.xlsx)
 | Results | [Tables](results/tables/) · [Figures](results/figures/) | Verified aggregate evidence and plots |
 | Documentation | [Source manifest](docs/source_manifest.csv) · [Running the code](docs/RUNNING.md) | Provenance and execution limitations |
 
